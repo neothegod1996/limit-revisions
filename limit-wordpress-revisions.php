@@ -95,6 +95,7 @@ function cmr_lwr_fields_callback( $args ) {
     echo '<input id="cmr_lwr_one" type="number" step="1" min="0" name="cmr_lwr_settings[one]" value="' . esc_attr( $settings['one'] ) . '" aria-describedby="cmr_lwr_help"' . disabled( $locked, true, false ) . ' />';
     echo '<p id="cmr_lwr_help" class="description">' . esc_html__( 'Leave empty to use the WordPress default. Zero disables ordinary revisions; autosaves are managed separately.', 'limit-revisions' ) . '</p>';
     if ( $locked ) {
+        /* translators: %s: Current effective limit of post revisions. */
         echo '<p class="description">' . esc_html( sprintf( __( 'This setting is controlled by wp-config.php or another plugin. Effective value: %s.', 'limit-revisions' ), (string) constant( 'WP_POST_REVISIONS' ) ) ) . '</p>';
     }
 
