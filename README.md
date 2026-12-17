@@ -6,7 +6,7 @@ WordPress plugin by [Carlos Martínez Romero](https://profiles.wordpress.org/car
 
 ## Recovery status
 
-Repository scaffold only. Original published source download pending; this is not an installable plugin yet.
+Original published source recovered. Functional, security and compatibility audit pending.
 
 Published version recorded on 2026-12-17: 1.0.0.
 
@@ -19,3 +19,4 @@ Read AGENTS.md before modifying this repository. Preserve existing option names 
 The existing published PHP and readme.txt have not been modified during repository setup. Compatibility has not yet been retested.
 
 Development files must be excluded from a release package; .distignore is a packaging input and does not by itself filter a manually uploaded package.
+
