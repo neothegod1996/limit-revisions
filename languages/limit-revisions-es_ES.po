@@ -1,0 +1,17 @@
+msgid ""
+msgstr "Project-Id-Version: Limit Revisions 1.0.1\nLanguage: es_ES\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Enter a valid whole number. The previous setting has been kept."
+msgstr "Introduce un número entero válido. Se ha conservado el ajuste anterior."
+
+msgid "Leave empty to use the WordPress default. Zero disables ordinary revisions; autosaves are managed separately."
+msgstr "Déjalo vacío para usar el valor predeterminado de WordPress. El cero desactiva las revisiones ordinarias; los autoguardados se gestionan por separado."
+
+msgid "Limit Revisions"
+msgstr "Limitar las revisiones"
+
+msgid "Limit of revisions"
+msgstr "Límite de revisiones"
+
+msgid "This setting is controlled by wp-config.php or another plugin. Effective value: %s."
+msgstr "Este ajuste está controlado por wp-config.php u otro plugin. Valor efectivo: %s."
